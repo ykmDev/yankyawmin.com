@@ -444,6 +444,15 @@ section[id] {
     margin: 0 0 36px;
 }
 
+/* Larger 404 number on mobile */
+@media (max-width: 600px) {
+    h1.error-code {
+        font-size: clamp(150px, 38vw, 210px) !important;
+        line-height: 0.85;
+        margin-bottom: 28px;
+    }
+}
+
 .error-actions {
     display: flex;
     flex-wrap: wrap;
