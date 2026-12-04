@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>document.documentElement.classList.add('js'); try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light' } catch (e) { }</script>
+    <title>ヤン・チョー・ミン</title>
+    <meta name="description"
+        content="ヤン・チョー・ミンのポートフォリオ。7年以上のWebアプリケーション開発経験を持つソフトウェアエンジニア。Laravel、AWS、Linux、Dockerを活用した開発・デプロイ・運用経験を紹介します。">
+    <link rel="icon" type="image/png" sizes="96x96" href="images/favicon-96x96.png">
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Noto+Sans+JP:wght@400;500;800&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+Myanmar:wght@400;700&display=swap">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+    <div
+        style="background: var(--bg); color: var(--ink); font-family: 'Noto Sans JP', 'Noto Sans Myanmar', sans-serif; line-height: 1.8; min-height: 100vh">
+        <div style="max-width: 1080px; margin: 0 auto; padding: 0 24px">
+            <header id="top"
+                style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 24px 0">
+                <a href="index.html"
+                            style="font-family: 'Archivo', 'Noto Sans JP', 'Noto Sans Myanmar', sans-serif; font-weight: 800; font-size: 20px; text-decoration: none; padding: 8px 0; display: flex; align-items: center; gap: 12px">
+                            <span class="avatar" aria-hidden="true"
+                                style="width: 48px; height: 48px; flex: none; border-radius: 50%; box-sizing: border-box; background: var(--soft); display: flex; align-items: center; justify-content: center; font-size: 14px">
+                                YM
+                                <img src="images/profile.webp" alt="" onerror="this.remove()">
+                            </span>
+                            Yan Kyaw Min
+                        </a>
+                <div style="display: flex; flex-wrap: wrap; gap: 4px"><a class="lang" lang="ja" href="index.html"
+                        aria-current="page">日本語</a><a class="lang" lang="en" href="en/index.html">EN</a><a class="lang"
+                        lang="my" href="my/index.html">မြန်မာ</a><button id="theme" type="button" aria-pressed="false"
+                        aria-label="Dark mode"
+                        style="min-width: 48px; min-height: 44px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); color: var(--ink); font: inherit; cursor: pointer">◐</button>
+                </div>
+                <nav style="flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 14px"><a
+                        class="home" href="#top" style="text-decoration: none">ホーム</a><a href="#work"
+                        style="text-decoration: none; padding: 8px 0; border-top: 3px solid var(--ink); min-width: 88px"><span
+                            aria-hidden="true"
+                            style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--acc)">01</span>開発実績</a><a
+                        href="#pr"
+                        style="text-decoration: none; padding: 8px 0; border-top: 3px solid var(--ink); min-width: 88px"><span
+                            aria-hidden="true"
+                            style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--acc)">02</span>自己PR</a><a
+                        href="#career"
+                        style="text-decoration: none; padding: 8px 0; border-top: 3px solid var(--ink); min-width: 88px"><span
+                            aria-hidden="true"
+                            style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--acc)">03</span>職務経歴</a><a
+                        href="#skills"
+                        style="text-decoration: none; padding: 8px 0; border-top: 3px solid var(--ink); min-width: 88px"><span
+                            aria-hidden="true"
+                            style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--acc)">04</span>スキル・資格</a>
+                    <!-- <a
+                        href="#blog"
+                        style="text-decoration: none; padding: 8px 0; border-top: 3px solid var(--ink); min-width: 88px"><span
+                            aria-hidden="true"
+                            style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--acc)">05</span>ブログ</a> -->
+                </nav><button class="burger" type="button" aria-label="Menu"
+                    aria-expanded="false"><span></span><span></span><span></span></button>
+            </header>
+            <section class="hero">
+                <div class="hero-main">
+                  <div class="hero-eyebrow">[ SOFTWARE DEVELOPER ] · ヤン・チョー・ミン</div>
+                  <h1 class="hero-title">開発経験を、
+                    クラウドの力へ。</h1>
+                    <p class="hero-lead">
+                        Webアプリケーションの開発・運用経験を軸に、<a class="mark" href="#skills">AWS・Linux・Docker</a>を活かしたCloud / DevOps領域に取り組んでいます。設計から運用まで、信頼性の高いサービスを届けます。
+                    </p>
+                  <div class="hero-actions">
+                    <a class="btn-primary" href="#work">開発実績を見る →</a>
+                    <a href="#contact" style="padding: 12px 0">お問い合わせ</a>
+                  </div>
+                </div>
+            
+                <div class="hero-stats">
+                  <div class="stat"><div class="stat-label">Web開発経験</div><div class="stat-value">7年以上</div></div>
+                  <div class="stat"><div class="stat-label">資格</div><div class="stat-value">AWS SAA-C03</div></div>
+                  <div class="stat"><div class="stat-label">主な技術</div><div class="stat-value">PHP / JS / Laravel / AWS</div></div>
+                  <div class="stat"><div class="stat-label">活動拠点</div><div class="stat-value">Tokyo、Japan</div></div>
+                </div>
+            
+                <a class="scroll-cue" href="#work">
+                  <span>スクロールして実績を見る</span>
+                  <span class="scroll-line" aria-hidden="true"></span>
+                </a>
+              </section>
+
+            <!-- PROJECTS -->
+            <section id="work" data-reveal="1" style="padding: 72px 0; border-top: 1px solid var(--line)">
+                <div style="display: flex; align-items: baseline; gap: 16px; margin-bottom: 32px">
+                    <span aria-hidden="true"
+                        style="font-family: 'JetBrains Mono', monospace; color: var(--acc)">01</span>
+                    <h2
+                        style="margin: 0; font-family: 'Archivo', 'Noto Sans JP', 'Noto Sans Myanmar', sans-serif; font-weight: 800; font-size: clamp(28px, 4vw, 44px); line-height: 1.4">
+                        開発実績
+                    </h2>
+                </div>
+                <!-- 日本語オンライン学習プラットフォーム -->
+                <article class="row"
+                    style="display: flex; flex-wrap: wrap; gap: 24px 40px; padding-top: 32px; padding-bottom: 32px; border-top: 1px solid var(--line)">
+                    <div aria-hidden="true"
+                        style="flex: 0 0 90px; font-family: 'Archivo', sans-serif; font-weight: 800; font-size: 64px; line-height: 1; color: var(--acc)">
+                        01
+                    </div>
+
+                    <div style="flex: 1 1 380px; min-width: 0">
+                        <div class="tags">
+                            <span class="tag tag-freelance">社内開発</span>
+                        </div>
+                        <h3 style="margin: 0 0 16px; font-size: 22px; font-weight: 700">
+                            <a class="mark" href="https://edu.hino-maru.com/" target="_blank"
+                                rel="noopener noreferrer">日本語オンライン学習プラットフォーム</a>
+                        </h3>
+
+                        <div
+                            style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">概要</div>
+                            <div style="flex: 1 1 240px">動画講座、単語学習、クイズ、JLPT対策を提供する日本語学習プラットフォーム。</div>
+                        </div>
+
+                        <div
+                            style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">担当業務</div>
+                            <div style="flex: 1 1 240px">要件定義 · 基本設計 · システム設計 · 開発 · テスト · デプロイ · 納品</div>
+                        </div>
+
+                        <div
+                            style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">使用技術</div>
+                            <div style="flex: 1 1 240px">PHP 8.3 · Laravel 11 · Filament 3 · React 19 · Azure · Redis ·
+                                Pusher · HLS · GitHub Actions</div>
+                        </div>
+
+                        <div
+                            style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">主な機能</div>
+                            <div style="flex: 1 1 240px">HLS動画配信 · 単語カード · クイズ · JLPT試験対策 · 学習進捗管理 · リアルタイムチャット ·
+                                授業・出席管理</div>
+                        </div>
+                        <div
+                            style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">プロジェクト</div>
+                            <div style="flex: 1 1 240px">
+                                <a href="https://edu.hino-maru.com/" target="_blank" rel="noopener noreferrer">プロジェクトを見る
+                                    →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <figure class="project-shot">
+                        <a href="https://edu.hino-maru.com/" target="_blank" rel="noopener noreferrer"
+                           aria-label="日本語オンライン学習プラットフォーム">
+                            <img src="images/projects/hino-maru-edu.jpg"
+                                 alt="日本語オンライン学習プラットフォームのスクリーンショット"
+                                 width="1280" height="800" loading="lazy" decoding="async"
+                                 onerror="this.closest('.project-shot').classList.add('no-img'); this.remove()">
+                        </a>
+                        <figcaption>日本語オンライン学習プラットフォーム</figcaption>
+                    </figure>
+                </article>
+
+                <!--  車両レンタルサービス -->
+                <article class="row"
+                    style="display: flex; flex-wrap: wrap; gap: 24px 40px; padding-top: 32px; padding-bottom: 32px; border-top: 1px solid var(--line)">
+                    <div aria-hidden="true"
+                        style="flex: 0 0 90px; font-family: 'Archivo', sans-serif; font-weight: 800; font-size: 64px; line-height: 1; color: var(--acc)">
+                        02
+                    </div>
+
+                    <div style="flex: 1 1 380px; min-width: 0">
+                        <div class="tags">
+                            <span class="tag tag-freelance">フリーランス</span>
+                        </div>
+                        <h3 style="margin: 0 0 16px; font-size: 22px; font-weight: 700">
+                            車両レンタルサービス
+                        </h3>
+
+                        <div
+                            style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">概要</div>
+                            <div style="flex: 1 1 240px">車両の検索からレンタル期間の選択、オンライン予約まで対応した、 タイ語・英語の二言語対応レンタルプラットフォーム。</div>
+                        </div>
+
+                        <div
+                            style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">担当業務</div>
+                            <div style="flex: 1 1 240px">Webアプリケーション開発</div>
+                        </div>
+
+                        <div
+                            style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">使用技術</div>
+                            <div style="flex: 1 1 240px"> PHP 8.1 · Laravel 10 · Filament 3 · Livewire · Tailwind CSS ·
+                                MySQL · Nginx</div>
+                        </div>
+
+                        <div
+                            style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">主な機能</div>
+                            <div style="flex: 1 1 240px">利用者登録 · 入退場記録 · 居室管理 · スマートカード登録</div>
+                        </div>
+                    </div>
+
+                    <figure class="project-shot">
+                        <a href="https://punyarrama.com/yawgi/create/public" target="_blank" rel="noopener noreferrer"
+                           aria-label="車両レンタルサービス">
+                            <img src="images/projects/tchaorot_home.jpg"
+                                 alt="車両レンタルサービス"
+                                 width="1280" height="800" loading="lazy" decoding="async"
+                                 onerror="this.closest('.project-shot').classList.add('no-img'); this.remove()">
+                        </a>
+                        <figcaption>車両レンタルサービス</figcaption>
+                    </figure>
+                </article>
+                <!-- 僧院管理システム -->
+                <article class="row"
+                    style="display: flex; flex-wrap: wrap; gap: 24px 40px; padding-top: 32px; padding-bottom: 32px; border-top: 1px solid var(--line)">
+                    <div aria-hidden="true"
+                        style="flex: 0 0 90px; font-family: 'Archivo', sans-serif; font-weight: 800; font-size: 64px; line-height: 1; color: var(--acc)">
+                        03
+                    </div>
+
+                    <div style="flex: 1 1 380px; min-width: 0">
+                        <div class="tags">
+                            <span class="tag tag-freelance">フリーランス</span>
+                        </div>
+                        <h3 style="margin: 0 0 16px; font-size: 22px; font-weight: 700">
+                            <a class="mark" href="https://punyarrama.com/yawgi/create/public" target="_blank"
+                                rel="noopener noreferrer">僧院管理システム</a>
+                        </h3>
+
+                        <div
+                            style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">概要</div>
+                            <div style="flex: 1 1 240px">僧院・瞑想センター向けの管理システム。僧侶・尼僧の登録、入退場記録、居室管理などを一元管理。</div>
+                        </div>
+
+                        <div
+                            style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">担当業務</div>
+                            <div style="flex: 1 1 240px">データベース設計 · バックエンド・フロントエンド開発 · サーバーデプロイ</div>
+                        </div>
+
+                        <div
+                            style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">使用技術</div>
+                            <div style="flex: 1 1 240px">PHP 8.1 · Laravel 10 · React
+                                · MySQL · Nginx · DigitalOcean</div>
+                        </div>
+
+                        <div
+                            style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">主な機能</div>
+                            <div style="flex: 1 1 240px">利用者登録 · 入退場記録 · 居室管理 · スマートカード登録</div>
+                        </div>
+                        <div
+                            style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">プロジェクト</div>
+                            <div style="flex: 1 1 240px">
+                                <a href="https://punyarrama.com/yawgi/create/public" target="_blank"
+                                    rel="noopener noreferrer">プロジェクトを見る →</a>
+                            </div>
+                        </div>
+                    </div>
+                    <figure class="project-shot">
+                        <a href="https://punyarrama.com/yawgi/create/public" target="_blank" rel="noopener noreferrer"
+                           aria-label="僧院管理システム">
+                            <img src="images/projects/punyarrama.jpg"
+                                 alt="僧院管理システムのスクリーンショット"
+                                 width="1280" height="800" loading="lazy" decoding="async"
+                                 onerror="this.closest('.project-shot').classList.add('no-img'); this.remove()">
+                        </a>
+                        <figcaption>僧院管理システム</figcaption>
+                    </figure>
+                </article>
+
+                <!-- 受発注・配送管理システム -->
+                <article class="row"
+                    style="display: flex; flex-wrap: wrap; gap: 24px 40px; padding-top: 32px; padding-bottom: 32px; border-top: 1px solid var(--line)">
+                    <div aria-hidden="true"
+                        style="flex: 0 0 90px; font-family: 'Archivo', sans-serif; font-weight: 800; font-size: 64px; line-height: 1; color: var(--acc)">
+                        04
+                    </div>
+
+                    <div style="flex: 1 1 380px; min-width: 0">
+                        <div class="tags">
+                            <span class="tag tag-freelance">フリーランス</span>
+                        </div>
+                        <h3 style="margin: 0 0 16px; font-size: 22px; font-weight: 700">受発注・配送管理システム</h3>
+
+                        <div
+                            style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">概要</div>
+                            <div style="flex: 1 1 240px">顧客の事前注文から営業承認、配送業務、倉庫在庫までを管理するシステム。</div>
+                        </div>
+
+                        <div
+                            style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">担当業務</div>
+                            <div style="flex: 1 1 240px">Webアプリケーション開発 · バックエンドAPI · フロントエンド連携 · デプロイ</div>
+                        </div>
+
+                        <div
+                            style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">使用技術</div>
+                            <div style="flex: 1 1 240px">PHP 8.1 · Laravel 10 · React · MySQL · Nginx · AWS EC2 · AWS S3
+                            </div>
+                        </div>
+
+                        <div
+                            style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">主な機能</div>
+                            <div style="flex: 1 1 240px">事前注文管理 · 注文承認 · 配送管理 · 倉庫・商品管理</div>
+                        </div>
+                    </div>
+
+                    <div
+                        style="flex: 1 1 240px; min-height: 200px; display: flex; align-items: center; justify-content: center; background: var(--soft); border-radius: 12px; color: var(--sub)">
+                        受発注・配送管理システム
+                    </div>
+                </article>
+
+            </section>
+
+            <section id="pr" data-reveal="1" style="padding: 72px 0; border-top: 1px solid var(--line)">
+                <div style="display: flex; align-items: baseline; gap: 16px; margin-bottom: 32px"><span
+                        aria-hidden="true" style="font-family: 'JetBrains Mono', monospace; color: var(--acc)">02</span>
+                    <h2
+                        style="margin: 0; font-family: 'Archivo', 'Noto Sans JP', 'Noto Sans Myanmar', sans-serif; font-weight: 800; font-size: clamp(28px, 4vw, 44px); line-height: 1.4">
+                        自己PR</h2>
+                </div>
+                <div style="margin-bottom: 24px">
+                    <h3 style="margin: 0 0 4px; font-size: 17px">強み</h3>
+                    <p style="margin: 0">
+                        Webアプリケーション開発で培った経験をもとに、アプリケーションだけでなく、その稼働を支えるサーバーやデプロイ環境まで一貫して考えられることが強みです。Laravelを用いた開発に加え、Ubuntu・Nginx・PHP-FPM環境での本番デプロイや運用、トラブルシューティングにも取り組んできました。
+                    </p>
+                </div>
+                <div style="margin-bottom: 24px">
+                    <h3 style="margin: 0 0 4px; font-size: 17px">チームでの働き方</h3>
+                    <p style="margin: 0">
+                        過去のプロジェクトでは、リード開発者としてプロジェクト計画、技術調査、データベース設計、コードレビュー、メンバーサポートに携わりました。チーム内で情報を共有し、品質と運用のしやすさを意識して開発を進めます。
+                    </p>
+                </div>
+                <div style="margin-bottom: 24px">
+                    <h3 style="margin: 0 0 4px; font-size: 17px">今後の目標</h3>
+                    <p style="margin: 0">
+                        これまでのソフトウェア開発経験を土台に、AWSを活用したクラウド設計、インフラ自動化、CI/CD、コンテナ運用の実践力を高めています。開発と運用の両方を理解し、信頼性の高いサービス提供に貢献できるCloud
+                        / DevOps Engineerを目指しています。</p>
+                </div>
+            </section>
+
+            <section id="career" data-reveal="1" style="padding: 72px 0; border-top: 1px solid var(--line)">
+                <div style="display: flex; align-items: baseline; gap: 16px; margin-bottom: 32px">
+                    <span aria-hidden="true"
+                        style="font-family: 'JetBrains Mono', monospace; color: var(--acc)">03</span>
+                    <h2
+                        style="margin: 0; font-family: 'Archivo', 'Noto Sans JP', 'Noto Sans Myanmar', sans-serif; font-weight: 800; font-size: clamp(28px, 4vw, 44px); line-height: 1.4">
+                        職務経歴
+                    </h2>
+                </div>
+
+                <!-- GFROG Global -->
+                <div style="padding: 0 0 24px 20px; border-left: 2px solid var(--acc)">
+                    <div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--sub)">
+                        2025年10月 〜 現在
+                    </div>
+                    <div style="font-weight: 700">
+                        <a href="https://gfrog-global.com/" target="_blank" rel="noopener noreferrer">
+                            GFROG Global
+                        </a> ・ Lead Web Developer
+                    </div>
+                    <div style="margin-top: 6px">
+                        Webアプリケーションの企画・立ち上げから開発、インフラ構築、運用・保守まで幅広く担当。ドメイン・ホスティングの選定および取得、SSL証明書の設定、サーバー構築、デプロイ、コスト最適化に加え、業務自動化による運用負荷の軽減、システムアップデートやセキュリティパッチの適用など、プロジェクトのライフサイクル全体に携わっています。
+                    </div>
+                    <div style="margin-top: 8px; font-size: 14px; color: var(--sub)">
+                        主な技術：PHP、Laravel、WordPress、Tailwind
+                        CSS、React、JavaScript、MySQL、Nginx、Ubuntu、Docker、n8n、ロリポップ、DigitalOcean、Microsoft Azure
+                    </div>
+                </div>
+
+                <!-- Freelance -->
+                <div style="padding: 0 0 24px 20px; border-left: 2px solid var(--acc)">
+                    <div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--sub)">
+                        2024年6月 〜 2024年9月
+                    </div>
+                    <div style="font-weight: 700">
+                        フリーランス ・ Lead Web Developer
+                    </div>
+                    <div style="margin-top: 6px">
+                        車両レンタルサービスの開発に携わり、プロジェクト計画、技術調査、データベース設計・最適化、コードレビュー、テストなどを担当。
+                    </div>
+                    <div style="margin-top: 8px; font-size: 14px; color: var(--sub)">
+                        主な技術：PHP、Laravel、React、Tailwind CSS、JavaScript、MySQL
+                    </div>
+                </div>
+
+                <!-- iMyanmarHouse -->
+                <div style="padding: 0 0 24px 20px; border-left: 2px solid var(--acc)">
+                    <div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--sub)">
+                        2024年3月 〜 2024年5月
+                    </div>
+                    <div style="font-weight: 700">
+                        <a href="https://imyanmarhouse.com/" target="_blank" rel="noopener noreferrer">
+                            iMyanmarHouse Co., Ltd.
+                        </a> ・ Lead Web Developer
+                    </div>
+                    <div style="margin-top: 6px">
+                        コードレビュー、運用レビュー、単体テストを担当。
+                    </div>
+                    <div style="margin-top: 8px; font-size: 14px; color: var(--sub)">
+                        主な技術：JavaScript、PHP、Laravel、MySQL
+                    </div>
+                </div>
+
+                <!-- METATEAM MYANMAR -->
+                <div style="padding: 0 0 24px 20px; border-left: 2px solid var(--acc)">
+                    <div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--sub)">
+                        2019年3月 〜 2022年9月
+                    </div>
+                    <div style="font-weight: 700">
+                        <a href="https://metateammyanmar.com/" target="_blank" rel="noopener noreferrer">
+                            METATEAM MYANMAR Co., Ltd.
+                        </a> ・ Junior Web Developer / Senior Web Developer
+                    </div>
+                    <div style="margin-top: 6px">
+                        Webアプリケーションのフロントエンド・バックエンド開発、WordPress等のCMS開発、コードレビュー、運用確認、メンバーサポートを担当。
+                    </div>
+                    <div style="margin-top: 8px; font-size: 14px; color: var(--sub)">
+                        主な技術：JavaScript、Vue.js、Nuxt.js、PHP、Laravel、MySQL、Nginx、Ubuntu、Docker、AWS
+                    </div>
+                </div>
+            </section>
+
+
+            <section id="skills" data-reveal="1" style="padding: 72px 0; border-top: 1px solid var(--line)">
+                <div style="display: flex; align-items: baseline; gap: 16px; margin-bottom: 32px"><span
+                        aria-hidden="true" style="font-family: 'JetBrains Mono', monospace; color: var(--acc)">04</span>
+                    <h2
+                        style="margin: 0; font-family: 'Archivo', 'Noto Sans JP', 'Noto Sans Myanmar', sans-serif; font-weight: 800; font-size: clamp(28px, 4vw, 44px); line-height: 1.4">
+                        スキル・資格</h2>
+                </div>
+                <div
+                    style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                    <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">言語・フレームワーク</div>
+                    <div style="flex: 1 1 240px">
+                        PHP、JavaScript、Tailwind CSS、TypeScript、Python（基礎）、Bash、Laravel、Vue.js、Nuxt.js、React、Node.js
+                    </div>
+                </div>
+                <div
+                    style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                    <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">クラウド・インフラ</div>
+                    <div style="flex: 1 1 240px">AWS、DigitalOcean、Azure</div>
+                </div>
+                <div
+                    style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                    <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">資格・認定</div>
+                    <div style="flex: 1 1 240px">
+                        <ul style="padding-left: 20px; margin: 0">
+                            <li><strong>AWS Certified Solutions Architect – Associate (SAA-C03)</strong> · （2026年10月）
+                            </li>
+                            <li><strong>AWS Certified Cloud Practitioner (CLF-C02)</strong> · （2026年5月）</li>
+                            <li><strong>Terraform</strong> · （学習中）</li>
+                        </ul>
+                    </div>
+                </div>s
+                <div
+                    style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                    <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">語学資格</div>
+                    <div style="flex: 1 1 240px">
+                        <ul style="margin: 0; padding-left: 20px">
+                            <li>日本語 NAT-TEST 4級（2026年4月）日本語 NAT-TEST 4級（2026年4月）</li>
+                            <li><strong>JLPT N3</strong>· （学習中）</li>
+                        </ul>
+                    </div>
+                </div>
+                <div
+                    style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                    <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">学習中</div>
+                    <div style="flex: 1 1 240px">Terraform、AWS DevOps、CI/CD・インフラ自動化</div>
+                </div>
+                <div
+                    style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                    <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">学歴</div>
+                    <div style="flex: 1 1 240px">Myingyan Government Technical College（Myingyan GTC）<br>Bachelor of
+                        Technology（Electronic Communication）／2013–2016<br>Bachelor of Engineering（Electronic
+                        Communication）／2016–2018</div>
+                </div>
+                <div
+                    style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                    <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">受賞・活動</div>
+                    <div style="flex: 1 1 240px">JICA Job-matching Hackathon（Myanmar、2023年12月）— 優勝チームのメンター</div>
+                </div>
+            </section>
+            <!-- <section id="blog" data-reveal="1" style="padding: 72px 0; border-top: 1px solid var(--line)">
+                <div style="display: flex; align-items: baseline; gap: 16px; margin-bottom: 32px"><span
+                        aria-hidden="true" style="font-family: 'JetBrains Mono', monospace; color: var(--acc)">05</span>
+                    <h2
+                        style="margin: 0; font-family: 'Archivo', 'Noto Sans JP', 'Noto Sans Myanmar', sans-serif; font-weight: 800; font-size: clamp(28px, 4vw, 44px); line-height: 1.4">
+                        ブログ</h2>
+                </div>
+                <h3 style="margin: 0 0 20px; font-size: 18px">注目の記事</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px"><a
+                        class="card" href="blog/docker-basics-1/index.html"
+                        style="display: block; text-decoration: none; border: 1px solid var(--line); border-radius: 12px; overflow: hidden"><span
+                            aria-hidden="true"
+                            style="display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 10; background: #1d3557; color: #ffffff; font-family: 'JetBrains Mono', monospace; font-size: 28px; font-weight: 600">$
+                            docker</span><span style="display: block; padding: 16px 20px 20px"><span
+                                style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--acc)">Docker
+                                Basics · 1/3</span><span
+                                style="display: block; font-weight: 700; font-size: 18px">Docker とは？</span><span
+                                style="display: block; font-size: 13px; color: var(--sub)">技術記事</span></span></a>
+                    <div
+                        style="display: block; text-decoration: none; border: 1px solid var(--line); border-radius: 12px; overflow: hidden">
+                        <span aria-hidden="true"
+                            style="display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 10; background: #7a2e22; color: #ffffff; font-family: 'JetBrains Mono', monospace; font-size: 28px; font-weight: 600">{
+                            api }</span><span style="display: block; padding: 16px 20px 20px"><span
+                                style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--acc)">単発記事</span><span
+                                style="display: block; font-weight: 700; font-size: 18px">記事を準備中</span><span
+                                style="display: block; font-size: 13px; color: var(--sub)">技術記事</span></span></div>
+                    <div
+                        style="display: block; text-decoration: none; border: 1px solid var(--line); border-radius: 12px; overflow: hidden">
+                        <span aria-hidden="true"
+                            style="display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 10; background: #1f5c4a; color: #ffffff; font-family: 'JetBrains Mono', monospace; font-size: 28px; font-weight: 600">git
+                            log</span><span style="display: block; padding: 16px 20px 20px"><span
+                                style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--acc)">単発記事</span><span
+                                style="display: block; font-weight: 700; font-size: 18px">記事を準備中</span><span
+                                style="display: block; font-size: 13px; color: var(--sub)">技術記事</span></span></div>
+                </div>
+            </section> -->
+            <section id="contact"
+                style="padding: 48px 32px; background: var(--ink); color: var(--on); border-radius: 20px">
+                <h2 style="margin: 0 0 8px; font-size: 24px">ご連絡をお待ちしております。</h2>
+                <div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; overflow-wrap: anywhere"><a
+                        href="mailto:yankyawmin.ykm@gmail.com" style="color: inherit">yankyawmin.ykm@gmail.com</a> · <a
+                        href="https://github.com/ykmDev" style="color: inherit">GitHub</a> · <a
+                        href="https://www.linkedin.com/in/yan-kyaw-min-ykm" style="color: inherit">LinkedIn</a></div>
+            </section>
+            <footer style="padding: 24px 0 40px; font-size: 13px; color: var(--sub)">© 2026 Yan Kyaw Min</footer>
+        </div>
+    </div>
+    <script src="assets/main.js" defer></script>
+    <button id="backToTop" type="button" aria-label="ページの先頭へ戻る" title="Back to top">
+        <svg class="btt-ring" viewBox="0 0 48 48" aria-hidden="true">
+            <circle class="btt-track" cx="24" cy="24" r="22"></circle>
+            <circle class="btt-bar" cx="24" cy="24" r="22"></circle>
+        </svg>
+        <svg class="btt-arrow" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 19V5"></path>
+            <path d="m5 12 7-7 7 7"></path>
+        </svg>
+    </button>
+</body>
+
+</html>

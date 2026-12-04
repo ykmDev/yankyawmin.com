@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="my">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ရန်ကျော်မင်း</title>
+    <meta name="description"
+        content="Yan Kyaw Min ၏ Portfolio။ Full-stack Web Development၊ AWS၊ Cloud နှင့် DevOps နည်းပညာများကို စိတ်ဝင်စားသော Software Developer။">
+    <script>document.documentElement.classList.add('js'); try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light' } catch (e) { }</script>
+    <link rel="icon" type="image/png" sizes="96x96" href="../images/favicon-96x96.png">
+    <link rel="icon" href="../images/favicon.ico">
+    <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Noto+Sans+JP:wght@400;500;800&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+Myanmar:wght@400;700&display=swap">
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+
+<body>
+    <div
+        style="background: var(--bg); color: var(--ink); font-family: 'Noto Sans Myanmar', 'Noto Sans JP', sans-serif; line-height: 1.8; min-height: 100vh">
+        <div style="max-width: 1080px; margin: 0 auto; padding: 0 24px">
+
+            <header id="top"
+                style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 24px 0">
+                <a href="index.html"
+                    style="font-family: 'Archivo', 'Noto Sans JP', 'Noto Sans Myanmar', sans-serif; font-weight: 800; font-size: 20px; text-decoration: none; padding: 8px 0; display: flex; align-items: center; gap: 12px">
+                    <span class="avatar" aria-hidden="true"
+                        style="width: 48px; height: 48px; flex: none; border-radius: 50%; box-sizing: border-box; background: var(--soft); display: flex; align-items: center; justify-content: center; font-size: 14px">
+                        YM
+                        <img src="../images/profile.webp" alt="" onerror="this.remove()">
+                    </span>
+                    Yan Kyaw Min
+                </a>
+
+                <div style="display: flex; flex-wrap: wrap; gap: 4px">
+                    <a class="lang" lang="ja" href="../index.html">日本語</a>
+                    <a class="lang" lang="en" href="../en/index.html">EN</a>
+                    <a class="lang" lang="my" href="../my/index.html" aria-current="page">မြန်မာ</a>
+                    <button id="theme" type="button" aria-pressed="false" aria-label="Dark mode"
+                        style="min-width: 48px; min-height: 44px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); color: var(--ink); font: inherit; cursor: pointer">◐</button>
+                </div>
+
+                <nav style="flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 14px">
+                    <a class="home" href="#top" style="text-decoration: none">ပင်မစာမျက်နှာ</a>
+                    <a href="#work"
+                        style="text-decoration: none; padding: 8px 0; border-top: 3px solid var(--ink); min-width: 88px"><span
+                            aria-hidden="true"
+                            style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--acc)">01</span>ပရောဂျက်များ</a>
+                    <a href="#pr"
+                        style="text-decoration: none; padding: 8px 0; border-top: 3px solid var(--ink); min-width: 88px"><span
+                            aria-hidden="true"
+                            style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--acc)">02</span>မိတ်ဆက်</a>
+                    <a href="#career"
+                        style="text-decoration: none; padding: 8px 0; border-top: 3px solid var(--ink); min-width: 88px"><span
+                            aria-hidden="true"
+                            style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--acc)">03</span>လုပ်ငန်းအတွေ့အကြုံ</a>
+                    <a href="#skills"
+                        style="text-decoration: none; padding: 8px 0; border-top: 3px solid var(--ink); min-width: 88px"><span
+                            aria-hidden="true"
+                            style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--acc)">04</span>ကျွမ်းကျင်မှု</a>
+                    <!-- <a href="#blog"
+                        style="text-decoration: none; padding: 8px 0; border-top: 3px solid var(--line); min-width: 88px"><span
+                            aria-hidden="true"
+                            style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--acc)">05</span>ဘလော့ဂ်</a> -->
+                </nav>
+                <button class="burger" type="button" aria-label="Menu"
+                    aria-expanded="false"><span></span><span></span><span></span></button>
+            </header>
+
+            <section class="hero">
+                <div class="hero-main">
+                    <div class="hero-eyebrow">SOFTWARE DEVELOPER · CLOUD &amp; DEVOPS</div>
+        
+                    <h1 class="hero-title">အသုံးဝင်တဲ့
+                        Software တွေကို ဖန်တီးတယ်။</h1>
+        
+                    <p class="hero-lead">
+                        Web Application Development နဲ့ Production Environment စီမံခန့်ခွဲမှု အတွေ့အကြုံ ၇ နှစ်ကျော်ရှိပြီး AWS၊ Linux၊ Docker နဲ့ Cloud / DevOps ကို အခြေခံကာ ယုံကြည်စိတ်ချရတဲ့ Software များ တည်ဆောက်ပေးပါတယ်။
+                    </p>
+        
+                    <div class="hero-actions">
+                        <a class="btn-primary" href="#work">ပရောဂျက်များ ကြည့်ရန် →</a>
+                        <a href="#contact" style="padding: 12px 0">ဆက်သွယ်ရန်</a>
+                    </div>
+                </div>
+        
+                <div class="hero-stats">
+                    <div class="stat"><div class="stat-label">လုပ်ငန်းအတွေ့အကြုံ</div><div class="stat-value">7+ Years</div></div>
+                    <div class="stat"><div class="stat-label">Certification</div><div class="stat-value">AWS SAA-C03</div></div>
+                    <div class="stat"><div class="stat-label">အဓိက နည်းပညာများ</div><div class="stat-value">PHP / JS / Laravel / AWS</div></div>
+                    <div class="stat"><div class="stat-label">လက်ရှိနေထိုင်ရာ</div><div class="stat-value">Tokyo, Japan</div></div>
+                </div>
+        
+                <a class="scroll-cue" href="#work">
+                    <span>ဆက်ကြည့်ရန်</span>
+                    <span class="scroll-line" aria-hidden="true"></span>
+                </a>
+            </section>
+            
+            <section id="work" data-reveal="1" style="padding: 72px 0; border-top: 1px solid var(--line)">
+                <div style="display: flex; align-items: baseline; gap: 16px; margin-bottom: 32px">
+                    <span aria-hidden="true" style="font-family: 'JetBrains Mono', monospace; color: var(--acc)">01</span>
+                    <h2 style="margin: 0; font-family: 'Archivo', 'Noto Sans JP', 'Noto Sans Myanmar', sans-serif; font-weight: 800; font-size: clamp(28px, 4vw, 44px); line-height: 1.4">
+                        ပရောဂျက်များ
+                    </h2>
+                </div>
+
+                <!-- Project 01 -->
+                <article class="row" style="display: flex; flex-wrap: wrap; gap: 24px 40px; padding: 32px 0; border-top: 1px solid var(--line)">
+                    <div aria-hidden="true" style="flex: 0 0 90px; font-family: 'Archivo', sans-serif; font-weight: 800; font-size: 64px; line-height: 1; color: var(--acc)">01</div>
+
+                    <div style="flex: 1 1 380px; min-width: 0">
+                        <h3 style="margin: 0 0 16px; font-size: 22px; font-weight: 700">
+                            <a class="mark" href="https://edu.hino-maru.com/" target="_blank" rel="noopener noreferrer">Japanese E-learning Platform</a>
+                        </h3>
+
+                        <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">အကြောင်းအရာ</div>
+                            <div style="flex: 1 1 240px">Japanese Language လေ့လာသူများအတွက် Video Courses၊ Vocabulary၊ Quizzes နှင့် JLPT စာမေးပွဲလေ့ကျင့်မှုများ ပါဝင်သည့် Online Learning Platform။</div>
+                        </div>
+
+                        <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">တာဝန်ယူမှု</div>
+                            <div style="flex: 1 1 240px">Requirement Definition · Basic Design · System Design · Development · Testing · Deployment · Delivery</div>
+                        </div>
+
+                        <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">နည်းပညာ</div>
+                            <div style="flex: 1 1 240px">PHP 8.3 · Laravel 11 · Filament 3 · React 19 · Azure · Redis · Pusher · HLS · GitHub Actions</div>
+                        </div>
+
+                        <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">အဓိက Features</div>
+                            <div style="flex: 1 1 240px">HLS Video Streaming · Vocabulary Flashcards · Quizzes · JLPT Exam Practice · Learning Progress · Real-time Chat · Class &amp; Attendance Management</div>
+                        </div>
+
+                        <div style="padding-top: 12px">
+                            <a class="mark" href="https://edu.hino-maru.com/" target="_blank" rel="noopener noreferrer">Project ကို ကြည့်ရန် →</a>
+                        </div>
+                    </div>
+                    <figure class="project-shot">
+                        <a href="https://edu.hino-maru.com/" target="_blank" rel="noopener noreferrer"
+                           aria-label="Japanese E-learning Platform">
+                            <img src="../images/projects/hino-maru-edu.jpg"
+                                 alt="Screenshot of the Japanese E-learning Platform"
+                                 width="1280" height="800" loading="lazy" decoding="async"
+                                 onerror="this.closest('.project-shot').classList.add('no-img'); this.remove()">
+                        </a>
+                        <figcaption>Japanese E-learning Platform</figcaption>
+                    </figure>
+                </article>
+
+                <!-- Project 02 -->
+                <article class="row" style="display: flex; flex-wrap: wrap; gap: 24px 40px; padding: 32px 0; border-top: 1px solid var(--line)">
+                    <div aria-hidden="true" style="flex: 0 0 90px; font-family: 'Archivo', sans-serif; font-weight: 800; font-size: 64px; line-height: 1; color: var(--acc)">02</div>
+
+                    <div style="flex: 1 1 380px; min-width: 0">
+                        <h3 style="margin: 0 0 16px; font-size: 22px; font-weight: 700">
+                            Vehicle Rental Service
+                        </h3>
+
+                        <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">အကြောင်းအရာ</div>
+                            <div style="flex: 1 1 240px">Thai နှင့် English ဘာသာစကားနှစ်မျိုး အသုံးပြုနိုင်ပြီး ယာဉ်ရှာဖွေခြင်း၊ ငှားရမ်းမည့်ကာလ ရွေးချယ်ခြင်းနှင့် Online Booking ပြုလုပ်နိုင်သည့် Vehicle Rental Platform။</div>
+                        </div>
+
+                        <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">တာဝန်ယူမှု</div>
+                            <div style="flex: 1 1 240px">Web Application Development</div>
+                        </div>
+
+                        <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">နည်းပညာ</div>
+                            <div style="flex: 1 1 240px">PHP 8.1 · Laravel 10 · Filament 3 · Livewire · Tailwind CSS · MySQL · Nginx</div>
+                        </div>
+
+                        <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">အဓိက Features</div>
+                            <div style="flex: 1 1 240px">Vehicle Search · Rental Period Selection · Online Reservations · Thai &amp; English Support</div>
+                        </div>
+                    </div>
+
+                    <figure class="project-shot">
+                        <a href="https://punyarrama.com/yawgi/create/public" target="_blank" rel="noopener noreferrer"
+                           aria-label="Vehicle Rental Service">
+                            <img src="../images/projects/tchaorot_home.jpg"
+                                 alt="Screenshot of the Vehicle Rental Service"
+                                 width="1280" height="800" loading="lazy" decoding="async"
+                                 onerror="this.closest('.project-shot').classList.add('no-img'); this.remove()">
+                        </a>
+                        <figcaption>Vehicle Rental Service</figcaption>
+                    </figure>
+                </article>
+
+                <!-- Project 03 -->
+                <article class="row" style="display: flex; flex-wrap: wrap; gap: 24px 40px; padding: 32px 0; border-top: 1px solid var(--line)">
+                    <div aria-hidden="true" style="flex: 0 0 90px; font-family: 'Archivo', sans-serif; font-weight: 800; font-size: 64px; line-height: 1; color: var(--acc)">03</div>
+
+                    <div style="flex: 1 1 380px; min-width: 0">
+                        <h3 style="margin: 0 0 16px; font-size: 22px; font-weight: 700">
+                            <a class="mark" href="https://punyarrama.com/yawgi/create/public" target="_blank" rel="noopener noreferrer">Monastery Management System</a>
+                        </h3>
+
+                        <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">အကြောင်းအရာ</div>
+                            <div style="flex: 1 1 240px">ဘုန်းတော်ကြီးကျောင်းနှင့် တရားစခန်းများအတွက် သံဃာတော်၊ သီလရှင်များ စာရင်းသွင်းခြင်း၊ ဝင်ထွက်မှတ်တမ်းနှင့် အခန်းနေရာချထားမှုများကို တစ်နေရာတည်းတွင် စီမံခန့်ခွဲနိုင်သည့် System။</div>
+                        </div>
+
+                        <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">တာဝန်ယူမှု</div>
+                            <div style="flex: 1 1 240px">Database Design · Backend &amp; Frontend Development · Server Deployment</div>
+                        </div>
+
+                        <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">နည်းပညာ</div>
+                            <div style="flex: 1 1 240px">PHP 8.1 · Laravel 10 · React · MySQL · Nginx · DigitalOcean</div>
+                        </div>
+
+                        <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">အဓိက Features</div>
+                            <div style="flex: 1 1 240px">Member Registration · Entry / Exit Records · Room Management · Smart Card Registration</div>
+                        </div>
+
+                        <div style="padding-top: 12px">
+                            <a class="mark" href="https://punyarrama.com/yawgi/create/public" target="_blank" rel="noopener noreferrer">Project ကို ကြည့်ရန် →</a>
+                        </div>
+                    </div>
+
+                    <figure class="project-shot">
+                        <a href="https://punyarrama.com/yawgi/create/public" target="_blank" rel="noopener noreferrer"
+                           aria-label="Monastery Management System">
+                            <img src="../images/projects/punyarrama.jpg"
+                                 alt="Screenshot of the Monastery Management System"
+                                 width="1280" height="800" loading="lazy" decoding="async"
+                                 onerror="this.closest('.project-shot').classList.add('no-img'); this.remove()">
+                        </a>
+                        <figcaption>Monastery Management System</figcaption>
+                    </figure>
+                </article>
+
+                <!-- Project 04 -->
+                <article class="row" style="display: flex; flex-wrap: wrap; gap: 24px 40px; padding: 32px 0; border-top: 1px solid var(--line)">
+                    <div aria-hidden="true" style="flex: 0 0 90px; font-family: 'Archivo', sans-serif; font-weight: 800; font-size: 64px; line-height: 1; color: var(--acc)">04</div>
+
+                    <div style="flex: 1 1 380px; min-width: 0">
+                        <h3 style="margin: 0 0 16px; font-size: 22px; font-weight: 700">
+                            Pre-order &amp; Delivery Management System
+                        </h3>
+
+                        <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">အကြောင်းအရာ</div>
+                            <div style="flex: 1 1 240px">Customer များ၏ Pre-order မှစ၍ အရောင်းအတည်ပြုခြင်း၊ ပို့ဆောင်ရေးလုပ်ငန်းများနှင့် Warehouse Stock များအထိ စီမံခန့်ခွဲနိုင်သည့် System။</div>
+                        </div>
+
+                        <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">တာဝန်ယူမှု</div>
+                            <div style="flex: 1 1 240px">Web Application Development · Backend API · Frontend Integration · Deployment</div>
+                        </div>
+
+                        <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">နည်းပညာ</div>
+                            <div style="flex: 1 1 240px">PHP 8.1 · Laravel 10 · React · MySQL · Nginx · AWS EC2 · AWS S3</div>
+                        </div>
+
+                        <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
+                            <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">အဓိက Features</div>
+                            <div style="flex: 1 1 240px">Pre-order Management · Order Approval · Delivery Management · Warehouse &amp; Product Management</div>
+                        </div>
+                    </div>
+
+                    <div style="flex: 1 1 240px; min-height: 200px; display: flex; align-items: center; justify-content: center; background: var(--soft); border-radius: 12px; color: var(--sub)">
+                        Pre-order &amp; Delivery Management System
+                    </div>
+                </article>
+            </section>
+
+            <section id="pr" data-reveal="1" style="padding: 72px 0; border-top: 1px solid var(--line)">
+                <div style="display: flex; align-items: baseline; gap: 16px; margin-bottom: 32px">
+                    <span aria-hidden="true"
+                        style="font-family: 'JetBrains Mono', monospace; color: var(--acc)">02</span>
+                    <h2
+                        style="margin: 0; font-family: 'Archivo', 'Noto Sans JP', 'Noto Sans Myanmar', sans-serif; font-weight: 800; font-size: clamp(28px, 4vw, 44px); line-height: 1.4">
+                        ကျွန်တော့်အကြောင်း</h2>
+                </div>
+
+                <div style="margin-bottom: 24px">
+                    <h3 style="margin: 0 0 4px; font-size: 17px">ကျွန်တော့်ရဲ့ အားသာချက်များ</h3>
+                    <p style="margin: 0">Web Development နယ်ပယ်မှာ ၇ နှစ်ကျော် အတွေ့အကြုံရှိပြီး Backend နဲ့ Frontend
+                        နှစ်ဖက်စလုံးကို လုပ်ကိုင်နိုင်ပါတယ်။ Application တစ်ခုကို တည်ဆောက်ရုံသာမက Database Design၊
+                        Server Deployment နဲ့ Production Environment အထိ နားလည်ပြီး လုပ်ကိုင်နိုင်ဖို့ အာရုံစိုက်ပါတယ်။
+                    </p>
+                </div>
+
+                <div style="margin-bottom: 24px">
+                    <h3 style="margin: 0 0 4px; font-size: 17px">အဖွဲ့လိုက် လုပ်ဆောင်ပုံ</h3>
+                    <p style="margin: 0">Team Member များနဲ့ ပူးပေါင်းပြီး Project Planning၊ Requirement Investigation၊
+                        Database Design၊ Code Review နဲ့ Development လုပ်ငန်းစဉ်တွေမှာ ပါဝင်ခဲ့ပါတယ်။ ပြဿနာတစ်ခုကို
+                        ဖြေရှင်းရာမှာ အကြောင်းရင်းကို နားလည်အောင် လေ့လာပြီး ရေရှည်အသုံးဝင်မယ့် Solution ကို ရှာဖွေဖို့
+                        ကြိုးစားပါတယ်။</p>
+                </div>
+
+                <div style="margin-bottom: 24px">
+                    <h3 style="margin: 0 0 4px; font-size: 17px">Cloud & DevOps ကို စိတ်ဝင်စားမှု</h3>
+                    <p style="margin: 0">Web Application Development အတွေ့အကြုံကို အခြေခံပြီး Cloud Infrastructure၊ AWS၊
+                        Linux၊ Docker နဲ့ Deployment Automation ပိုင်းတွေကို ဆက်လက်လေ့လာနေပါတယ်။ Software Development
+                        နဲ့ Infrastructure နှစ်ဖက်စလုံးကို နားလည်တဲ့ Engineer တစ်ယောက် ဖြစ်လာဖို့ ရည်မှန်းထားပါတယ်။</p>
+                </div>
+
+                <div style="margin-bottom: 24px">
+                    <h3 style="margin: 0 0 4px; font-size: 17px">ဂျပန်နိုင်ငံမှာ အလုပ်လုပ်ခြင်း</h3>
+                    <p style="margin: 0">လက်ရှိ ဂျပန်နိုင်ငံမှာ နေထိုင်ပြီး Japanese Language ကို လေ့လာနေပါတယ်။
+                        နည်းပညာပိုင်းဆိုင်ရာ အရည်အချင်းတွေကို ဆက်လက်မြှင့်တင်ရင်း နိုင်ငံတကာ Team တွေနဲ့
+                        ပူးပေါင်းလုပ်ကိုင်နိုင်တဲ့ Engineer တစ်ယောက် ဖြစ်လာဖို့ ကြိုးစားနေပါတယ်။</p>
+                </div>
+
+                <div style="margin-bottom: 24px">
+                    <h3 style="margin: 0 0 4px; font-size: 17px">ထူးခြားသော အောင်မြင်မှု</h3>
+                    <p style="margin: 0">2023 ခုနှစ် ဒီဇင်ဘာလတွင် ကျင်းပခဲ့သော JICA Job-matching Hackathon တွင် 1st
+                        Winner ရရှိခဲ့သည့် Team ၏ Mentor အဖြစ် ပါဝင်ခဲ့ပါတယ်။</p>
+                </div>
+            </section>
+
+            <section id="career" data-reveal="1" style="padding: 72px 0; border-top: 1px solid var(--line)">
+                <div style="display: flex; align-items: baseline; gap: 16px; margin-bottom: 32px">
+                    <span aria-hidden="true" style="font-family: 'JetBrains Mono', monospace; color: var(--acc)">03</span>
+                    <h2 style="margin: 0; font-family: 'Archivo', 'Noto Sans JP', 'Noto Sans Myanmar', sans-serif; font-weight: 800; font-size: clamp(28px, 4vw, 44px); line-height: 1.4">
+                        လုပ်ငန်းအတွေ့အကြုံ
+                    </h2>
+                </div>
+
+                <!-- GFROG Global -->
+                <div style="padding: 0 0 32px 20px; border-left: 2px solid var(--acc)">
+                    <div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--sub)">October 2025 – Present</div>
+                    <div style="font-weight: 700">
+                        <a class="mark" href="https://gfrog-global.com/" target="_blank" rel="noopener noreferrer">GFROG Global</a> · Lead Web Developer
+                    </div>
+                    <div style="margin-top: 8px">
+                        <ul style="padding-left: 20px; margin: 8px 0">
+                            <li>Project Planning မှ စတင်၍ Web Application များကို Launch ပြုလုပ်ခြင်း၊ Development၊ Infrastructure Setup၊ Operation နှင့် Maintenance အထိ Project Lifecycle တစ်ခုလုံးတွင် တာဝန်ယူဆောင်ရွက်ခြင်း။</li>
+                            <li>Domain နှင့် Hosting ရွေးချယ်ခြင်း၊ ဝယ်ယူခြင်း၊ SSL Configuration၊ Server Setup နှင့် Deployment များ ဆောင်ရွက်ခြင်း။</li>
+                            <li>Infrastructure Cost Optimization နှင့် လုပ်ငန်းစဉ်များကို Automation ပြုလုပ်ခြင်း။</li>
+                            <li>System Updates နှင့် Security Patches များ ဆောင်ရွက်၍ Production Environment ကို ထိန်းသိမ်းခြင်း။</li>
+                        </ul>
+                        <div style="font-size: 14px; color: var(--sub)">
+                            <strong>Key Technologies:</strong> PHP · Laravel · WordPress · Tailwind CSS · React · JavaScript · MySQL · Nginx · Ubuntu · Docker · n8n · Lolipop · DigitalOcean · Microsoft Azure
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Freelance -->
+                <div style="padding: 0 0 32px 20px; border-left: 2px solid var(--acc)">
+                    <div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--sub)">June 2024 – September 2024</div>
+                    <div style="font-weight: 700">Freelance · Lead Web Developer</div>
+                    <div style="margin-top: 8px">
+                        <ul style="padding-left: 20px; margin: 8px 0">
+                            <li>Vehicle Rental Service Project အတွက် Project Planning နှင့် Technical Research များ ဆောင်ရွက်ခြင်း။</li>
+                            <li>Database Design နှင့် Query Optimization များ ဆောင်ရွက်ခြင်း။</li>
+                            <li>Code Review နှင့် Application Testing များ ပြုလုပ်ခြင်း။</li>
+                        </ul>
+                        <div style="font-size: 14px; color: var(--sub)">
+                            <strong>Key Technologies:</strong> PHP · Laravel · React · Tailwind CSS · JavaScript · MySQL
+                        </div>
+                    </div>
+                </div>
+
+                <!-- iMyanmarHouse -->
+                <div style="padding: 0 0 32px 20px; border-left: 2px solid var(--acc)">
+                    <div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--sub)">March 2024 – May 2024</div>
+                    <div style="font-weight: 700">
+                        <a class="mark" href="https://imyanmarhouse.com/" target="_blank" rel="noopener noreferrer">iMyanmarHouse Co., Ltd.</a> · Lead Web Developer
+                    </div>
+                    <div style="margin-top: 8px">
+                        <ul style="padding-left: 20px; margin: 8px 0">
+                            <li>Code Review များ ပြုလုပ်ပြီး Code Quality ကို စစ်ဆေးခြင်း။</li>
+                            <li>Application Operation များကို Review ပြုလုပ်ခြင်း။</li>
+                            <li>Unit Testing များ ဆောင်ရွက်ခြင်း။</li>
+                        </ul>
+                        <div style="font-size: 14px; color: var(--sub)">
+                            <strong>Key Technologies:</strong> JavaScript · PHP · Laravel · MySQL
+                        </div>
+                    </div>
+                </div>
+
+                <!-- METATEAM MYANMAR -->
+                <div style="padding: 0 0 32px 20px; border-left: 2px solid var(--acc)">
+                    <div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--sub)">March 2019 – September 2022</div>
+                    <div style="font-weight: 700">
+                        <a class="mark" href="https://metateammyanmar.com/" target="_blank" rel="noopener noreferrer">METATEAM MYANMAR Co., Ltd.</a>
+                    </div>
+                    <div style="margin-top: 8px">
+                        <ul style="padding-left: 20px; margin: 8px 0">
+                            <li>Frontend နှင့် Backend Web Application Development များ ဆောင်ရွက်ခြင်း။</li>
+                            <li>WordPress အပါအဝင် CMS Website များ တည်ဆောက်ခြင်းနှင့် ပြုပြင်ထိန်းသိမ်းခြင်း။</li>
+                            <li>Code Review နှင့် Application Operation Review များ ပြုလုပ်ခြင်း။</li>
+                            <li>Team Member များကို Development လုပ်ငန်းများတွင် ကူညီပံ့ပိုးခြင်း။</li>
+                        </ul>
+                        <div style="font-size: 14px; color: var(--sub)">
+                            <strong>Key Technologies:</strong> JavaScript · Vue.js · Nuxt.js · PHP · Laravel · MySQL · Nginx · Ubuntu · Docker · AWS
+                        </div>
+                    </div>
+                </div>
+            </section>
+                        
+            <section id="skills" data-reveal="1" style="padding: 72px 0; border-top: 1px solid var(--line)">
+                <div style="display: flex; align-items: baseline; gap: 16px; margin-bottom: 32px">
+                    <span aria-hidden="true" style="font-family: 'JetBrains Mono', monospace; color: var(--acc)">04</span>
+                    <h2 style="margin: 0; font-family: 'Archivo', 'Noto Sans JP', 'Noto Sans Myanmar', sans-serif; font-weight: 800; font-size: clamp(28px, 4vw, 44px); line-height: 1.4">
+                        ကျွမ်းကျင်မှုနှင့် လက်မှတ်များ
+                    </h2>
+                </div>
+
+                <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-top: 1px solid var(--line)">
+                    <div style="flex: 0 0 180px; color: var(--sub); font-size: 14px">Programming Languages</div>
+                    <div style="flex: 1 1 240px">PHP · JavaScript · TypeScript · Python · Bash · HTML · CSS · SCSS · SQL</div>
+                </div>
+
+                <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-top: 1px solid var(--line)">
+                    <div style="flex: 0 0 180px; color: var(--sub); font-size: 14px">Frameworks &amp; Libraries</div>
+                    <div style="flex: 1 1 240px">Laravel · Filament · Vue.js · Nuxt.js · React.js · Node.js · Express.js · WordPress</div>
+                </div>
+
+                <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-top: 1px solid var(--line)">
+                    <div style="flex: 0 0 180px; color: var(--sub); font-size: 14px">Databases</div>
+                    <div style="flex: 1 1 240px">MySQL · PostgreSQL · MariaDB · SQLite · MongoDB · Redis · DynamoDB</div>
+                </div>
+
+                <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-top: 1px solid var(--line)">
+                    <div style="flex: 0 0 180px; color: var(--sub); font-size: 14px">Cloud &amp; Infrastructure</div>
+                    <div style="flex: 1 1 240px">AWS · DigitalOcean · Microsoft Azure · Linux · Nginx · Docker · Vagrant · EC2 · S3 · CodeDeploy</div>
+                </div>
+
+                <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-top: 1px solid var(--line)">
+                    <div style="flex: 0 0 180px; color: var(--sub); font-size: 14px">CI/CD &amp; Tools</div>
+                    <div style="flex: 1 1 240px">CircleCI · GitHub Actions · GitHub · GitLab · Bitbucket · Laravel Vapor · Ansible · SSH Deployment</div>
+                </div>
+
+                <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-top: 1px solid var(--line)">
+                    <div style="flex: 0 0 180px; color: var(--sub); font-size: 14px">Development Tools</div>
+                    <div style="flex: 1 1 240px">Git · Postman · Figma · Adobe XD · Draw.io · dbdiagram.io · VS Code · Jira</div>
+                </div>
+
+                <!-- IT Certifications -->
+                <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-top: 1px solid var(--line)">
+                    <div style="flex: 0 0 180px; color: var(--sub); font-size: 14px">IT Certifications</div>
+                    <div style="flex: 1 1 240px">
+                        <ul style="padding-left: 20px; margin: 0">
+                            <li><strong>AWS Certified Solutions Architect – Associate (SAA-C03)</strong> · October 2026</li>
+                            <li><strong>AWS Certified Cloud Practitioner (CLF-C02)</strong> · May 2026</li>
+                            <li><strong>Terraform</strong> · Currently Learning</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Japanese Language -->
+                <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-top: 1px solid var(--line)">
+                    <div style="flex: 0 0 180px; color: var(--sub); font-size: 14px">Japanese Language</div>
+                    <div style="flex: 1 1 240px">
+                        <ul style="padding-left: 20px; margin: 0">
+                            <li><strong>NAT-TEST Level 4 (N4)</strong> · April 2026</li>
+                            <li><strong>JLPT N3</strong> · Currently Learning</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-top: 1px solid var(--line)">
+                    <div style="flex: 0 0 180px; color: var(--sub); font-size: 14px">ပညာရေး</div>
+                    <div style="flex: 1 1 240px">
+                        <strong>Myingyan Government Technological College</strong><br>
+                        Bachelor of Engineering (Electronic Communication) · 2016–2018<br>
+                        Bachelor of Technology (Electronic Communication) · 2013–2016
+                    </div>
+                </div>
+
+                <!-- Languages -->
+                <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-top: 1px solid var(--line)">
+                    <div style="flex: 0 0 180px; color: var(--sub); font-size: 14px">ဘာသာစကားများ</div>
+                    <div style="flex: 1 1 240px">
+                        Burmese · Native<br>
+                        English · Conversational<br>
+                        Japanese · NAT-TEST N4 (Passed) · JLPT N3 (Learning)
+                    </div>
+                </div>
+            </section>
+
+            <section id="blog" data-reveal="1" style="padding: 72px 0; border-top: 1px solid var(--line)">
+                <div style="display: flex; align-items: baseline; gap: 16px; margin-bottom: 32px">
+                    <span aria-hidden="true"
+                        style="font-family: 'JetBrains Mono', monospace; color: var(--acc)">05</span>
+                    <h2
+                        style="margin: 0; font-family: 'Archivo', 'Noto Sans JP', 'Noto Sans Myanmar', sans-serif; font-weight: 800; font-size: clamp(28px, 4vw, 44px); line-height: 1.4">
+                        ဘလော့ဂ်</h2>
+                </div>
+
+                <h3 style="margin: 0 0 20px; font-size: 18px">နည်းပညာဆိုင်ရာ ဆောင်းပါးများ</h3>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px">
+                    <a class="card" href="../blog/docker-basics-1/index.html"
+                        style="display: block; text-decoration: none; border: 1px solid var(--line); border-radius: 12px; overflow: hidden">
+                        <span aria-hidden="true"
+                            style="display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 10; background: #1d3557; color: #ffffff; font-family: 'JetBrains Mono', monospace; font-size: 28px; font-weight: 600">$
+                            docker</span>
+                        <span style="display: block; padding: 16px 20px 20px">
+                            <span
+                                style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--acc)">Docker
+                                Basics · 1/3</span>
+                            <span style="display: block; font-weight: 700; font-size: 18px">Docker ဆိုတာဘာလဲ။</span>
+                            <span style="display: block; font-size: 13px; color: var(--sub)">Docker အခြေခံ
+                                လေ့လာမှု</span>
+                        </span>
+                    </a>
+                </div>
+            </section>
+
+            <section id="contact"
+                style="padding: 48px 32px; background: var(--ink); color: var(--on); border-radius: 20px">
+                <h2 style="margin: 0 0 8px; font-size: 24px">အတူတကွ လုပ်ကိုင်ဖို့ ဆက်သွယ်နိုင်ပါတယ်။</h2>
+                <p style="margin: 0 0 20px; opacity: .8">အလုပ်အကိုင်အခွင့်အလမ်းများ၊ နည်းပညာဆိုင်ရာ ဆွေးနွေးမှုများနှင့်
+                    ပူးပေါင်းလုပ်ကိုင်မှုများအတွက် ဆက်သွယ်နိုင်ပါတယ်။</p>
+                <div
+                    style="font-family: 'JetBrains Mono', monospace; font-size: 14px; overflow-wrap: anywhere; display: flex; flex-direction: column; gap: 8px">
+                    <a href="mailto:yankyawmin.ykm@gmail.com" style="color: inherit">yankyawmin.ykm@gmail.com</a>
+                    <a href="https://github.com/ykmDev" target="_blank" rel="noopener noreferrer"
+                        style="color: inherit">GitHub · github.com/ykmDev</a>
+                    <a href="https://www.linkedin.com/in/yan-kyaw-min-ykm" target="_blank" rel="noopener noreferrer"
+                        style="color: inherit">LinkedIn · yan-kyaw-min-ykm</a>
+                </div>
+            </section>
+
+            <footer style="padding: 24px 0 40px; font-size: 13px; color: var(--sub)">© 2026 Yan Kyaw Min ·
+                မူပိုင်ခွင့်အားလုံး ရယူထားသည်။</footer>
+
+        </div>
+    </div>
+    <script src="../assets/main.js" defer></script>
+</body>
+
+</html>
