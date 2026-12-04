@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>document.documentElement.classList.add('js'); try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light' } catch (e) { }</script>
+    <title>ヤン・チョー・ミン</title>
+    <meta name="description"
+        content="ヤン・チョー・ミンのポートフォリオ。7年以上のWebアプリケーション開発経験を持つソフトウェアエンジニア。Laravel、AWS、Linux、Dockerを活用した開発・デプロイ・運用経験を紹介します。">
+    <link rel="icon" type="image/png" sizes="96x96" href="images/favicon-96x96.png">
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Noto+Sans+JP:wght@400;500;800&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+Myanmar:wght@400;700&display=swap">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+    <div
+        style="background: var(--bg); color: var(--ink); font-family: 'Noto Sans JP', 'Noto Sans Myanmar', sans-serif; line-height: 1.8; min-height: 100vh">
+        <div style="max-width: 1080px; margin: 0 auto; padding: 0 24px">
+            <header id="top"
+                style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 24px 0">
+                <a href="index.html"
+                            style="font-family: 'Archivo', 'Noto Sans JP', 'Noto Sans Myanmar', sans-serif; font-weight: 800; font-size: 20px; text-decoration: none; padding: 8px 0; display: flex; align-items: center; gap: 12px">
+                            <span class="avatar" aria-hidden="true"
+                                style="width: 48px; height: 48px; flex: none; border-radius: 50%; box-sizing: border-box; background: var(--soft); display: flex; align-items: center; justify-content: center; font-size: 14px">
+                                YM
+                                <img src="images/profile.webp" alt="" onerror="this.remove()">
+                            </span>
+                            Yan Kyaw Min
+                        </a>
+                <div style="display: flex; flex-wrap: wrap; gap: 4px">
+                    <a class="lang" lang="ja" href="/" aria-current="page">日本語</a>
+                    <a class="lang" lang="en" href="/en/">EN</a>
+                    <a class="lang" lang="my" href="/my/">မြန်မာ</a>
+                        <button id="theme" type="button" aria-pressed="false"
+                        aria-label="Dark mode"
+                        style="min-width: 48px; min-height: 44px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); color: var(--ink); font: inherit; cursor: pointer">◐</button>
+                </div>
+            </header>
+            <section class="hero">
+                <div class="hero-main">
+                  <div class="hero-eyebrow">[ ERROR 404 ] · PAGE NOT FOUND</div>
+                  <h1 class="hero-title error-code">404</h1>
+                    <p class="hero-lead">お探しのページが見つかりません。<br>
+                    申し訳ありません。お探しのページは移動または削除されたか、URLが間違っている可能性があります。</p>
+                    <div class="error-actions">
+                        <a class="btn-primary error-home" href="/">
+                            ホームに戻る
+                        </a>
+                    <a href="javascript:history.back()"  style="padding: 12px 0; text-decoration: none">トップページを見る</a>
+                  </div>
+                </div>
+              </section>
+            <footer style="padding: 24px 0 40px; font-size: 13px; color: var(--sub)">© 2026 Yan Kyaw Min</footer>
+        </div>
+    </div>
+    <script src="assets/main.js" defer></script>
+</body>
+
+</html>
