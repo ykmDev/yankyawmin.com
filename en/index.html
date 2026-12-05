@@ -15,6 +15,21 @@
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Noto+Sans+JP:wght@400;500;800&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+Myanmar:wght@400;700&display=swap">
     <link rel="stylesheet" href="../assets/style.css">
+    <script>
+        // On refresh, remove #work (or other #...) and start from the top
+        (function () {
+            var nav = performance.getEntriesByType('navigation')[0];
+    
+            if (nav && nav.type === 'reload' && location.hash) {
+                history.scrollRestoration = 'manual';
+                history.replaceState(null, '', location.pathname + location.search);
+    
+                window.addEventListener('load', function () {
+                    window.scrollTo({ top: 0, behavior: 'instant' });
+                });
+            }
+        })();
+    </script>
 </head>
 
 <body>
@@ -199,13 +214,13 @@
                     </div>
 
                     <figure class="project-shot">
-                        <a href="https://punyarrama.com/yawgi/create/public" target="_blank" rel="noopener noreferrer"
-                           aria-label="Vehicle Rental Service">
+                        <!-- <a href="" target="_blank" rel="noopener noreferrer"
+                           aria-label="Vehicle Rental Service"> -->
                             <img src="../images/projects/tchaorot_home.jpg"
                                  alt="Screenshot of the Vehicle Rental Service"
                                  width="1280" height="800" loading="lazy" decoding="async"
                                  onerror="this.closest('.project-shot').classList.add('no-img'); this.remove()">
-                        </a>
+                        <!-- </a> -->
                         <figcaption>Vehicle Rental Service</figcaption>
                     </figure>
                 </article>
@@ -314,10 +329,10 @@
                 </div>
 
                 <div style="margin-bottom: 24px">
-                    <h3 style="margin: 0 0 4px; font-size: 17px">Full-Stack Development</h3>
-                    <p style="margin: 0">I have experience developing web applications across both frontend and backend
-                        technologies. My work has included implementing features, designing database structures,
-                        improving queries, reviewing code, and supporting applications after deployment.</p>
+                    <h3 style="margin: 0 0 4px; font-size: 17px">My Strengths</h3>
+                    <p style="margin: 0">Full-stack developer with over 7 years of web development experience across frontend and
+                        backend. Capable of managing the entire project lifecycle, from requirements definition and system
+                        design to development, deployment, operation, and maintenance.</p>
                 </div>
 
                 <div style="margin-bottom: 24px">
@@ -337,9 +352,9 @@
 
                 <div style="margin-bottom: 24px">
                     <h3 style="margin: 0 0 4px; font-size: 17px">Working in Japan</h3>
-                    <p style="margin: 0">I am currently based in Japan and continue to improve my Japanese communication
-                        skills. I am interested in contributing my software development experience while growing further
-                        in cloud infrastructure and DevOps engineering.</p>
+                    <p style="margin: 0">I am currently based in Japan and continue to improve my Japanese
+                        communication skills. I want to use my development experience to contribute to a team in
+                        Japan.</p>
                 </div>
 
                 <div style="margin-bottom: 24px">
@@ -360,8 +375,11 @@
 
                 <!-- GFROG Global -->
                 <div style="padding: 0 0 24px 20px; border-left: 2px solid var(--acc)">
-                    <div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--sub)">
-                        October 2025 – Present
+                    <div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--sub)"
+                        class="career-period"
+                        data-start="2024-10"
+                        data-current="true">
+                        October 2024 – Present
                     </div>
                     <div style="font-weight: 700">
                         <a href="https://gfrog-global.com/" target="_blank" rel="noopener noreferrer">
@@ -378,7 +396,10 @@
 
                 <!-- Freelance -->
                 <div style="padding: 0 0 24px 20px; border-left: 2px solid var(--acc)">
-                    <div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--sub)">
+                    <div class="career-period"
+                        data-start="2024-06"
+                        data-end="2024-09"
+                        style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--sub)">
                         June 2024 – September 2024
                     </div>
                     <div style="font-weight: 700">
@@ -394,8 +415,11 @@
 
                 <!-- iMyanmarHouse -->
                 <div style="padding: 0 0 24px 20px; border-left: 2px solid var(--acc)">
-                    <div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--sub)">
-                        March 2024 – May 2024
+                    <div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--sub)"
+                        class="career-period"
+                        data-start="2024-04"
+                        data-end="2024-05">
+                        April 2024 – May 2024
                     </div>
                     <div style="font-weight: 700">
                         <a href="https://imyanmarhouse.com/" target="_blank" rel="noopener noreferrer">
@@ -412,8 +436,11 @@
 
                 <!-- METATEAM MYANMAR -->
                 <div style="padding: 0 0 24px 20px; border-left: 2px solid var(--acc)">
-                    <div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--sub)">
-                        March 2019 – September 2022
+                    <div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--sub)"
+                        class="career-period"
+                        data-start="2019-03"
+                        data-end="2024-03">
+                        March 2019 – March 2024
                     </div>
                     <div style="font-weight: 700">
                         <a href="https://metateammyanmar.com/" target="_blank" rel="noopener noreferrer">
@@ -489,14 +516,14 @@
                 <div
                     style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
                     <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">Languages</div>
-                    <div style="flex: 1 1 240px">Burmese (Native), English (Fluent), Japanese (N3)</div>
+                    <div style="flex: 1 1 240px">Burmese (Native), English (Upper-Intermediate), Japanese (N3)</div>
                 </div>
             
                 <div
                     style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 10px 0; border-top: 1px solid var(--line)">
                     <div style="flex: 0 0 140px; color: var(--sub); font-size: 14px">Awards & Activities</div>
                     <div style="flex: 1 1 240px">
-                        JICA Job-matching Hackathon (Myanmar, December 2023) — Mentor for the winning team
+                        JICA Job-matching Hackathon (Myanmar, December 2023) — Mentor for the 1st winning team
                     </div>
                 </div>
             </section>

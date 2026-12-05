@@ -213,3 +213,58 @@ if (backToTop) {
         backToTop.blur();
     });
 }
+
+document.querySelectorAll('.career-period').forEach((element) => {
+    const [startYear, startMonth] = element.dataset.start.split('-').map(Number);
+
+    const end = element.dataset.current === 'true'
+        ? new Date()
+        : element.dataset.end
+            ? new Date(...element.dataset.end.split('-').map((v, i) =>
+                i === 0 ? Number(v) : Number(v) - 1
+            ), 1)
+            : null;
+
+    if (!end) return;
+
+    const months =
+        (end.getFullYear() - startYear) * 12 +
+        (end.getMonth() - (startMonth - 1)) + 1;
+
+    const years = Math.floor(months / 12);
+    const remainingMonths = months % 12;
+
+    const lang = document.documentElement.lang;
+
+    let duration = '';
+
+    if (lang === 'ja') {
+        duration = [
+            years > 0 ? `${years}年` : '',
+            remainingMonths > 0 ? `${remainingMonths}ヶ月` : ''
+        ].filter(Boolean).join('');
+
+    } else if (lang === 'my') {
+        const myNumbers = ['၀', '၁', '၂', '၃', '၄', '၅', '၆', '၇', '၈', '၉'];
+
+        const toMyanmarNumber = (number) =>
+            String(number).replace(/\d/g, digit => myNumbers[digit]);
+
+        duration = [
+            years > 0 ? `${toMyanmarNumber(years)} နှစ်` : '',
+            remainingMonths > 0 ? `${toMyanmarNumber(remainingMonths)} လ` : ''
+        ].filter(Boolean).join(' ');
+
+    } else {
+        duration = [
+            years > 0 ? `${years} ${years === 1 ? 'year' : 'years'}` : '',
+            remainingMonths > 0
+                ? `${remainingMonths} ${remainingMonths === 1 ? 'month' : 'months'}`
+                : ''
+        ].filter(Boolean).join(' ');
+    }
+
+    if (duration) {
+        element.textContent += ` (${duration})`;
+    }
+});

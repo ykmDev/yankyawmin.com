@@ -817,4 +817,139 @@ html[lang="my"] .hero-eyebrow {
 }
 
 
+/* ==========================================
+   10. iPhone-size screens only (keep this last)
+========================================== */
+
+@media (min-width: 375px) and (max-width: 430px) and (orientation: portrait) {
+    .hero {
+        padding: 16px 0 0;
+    }
+
+    .scroll-cue {
+        position: static;
+        transform: none;
+        align-self: center;
+        margin-top: 20px;
+        padding-bottom: 12px;
+    }
+
+    .scroll-line {
+        height: 24px;
+    }
+
+    .hero-stats {
+        gap: 8px;
+        margin-top: 20px;
+    }
+
+    .stat {
+        padding: 8px 10px;
+        line-height: 1.5;
+    }
+
+    .stat-label {
+        font-size: 11px;
+    }
+
+    .stat-value {
+        font-size: 13px;
+    }
+}
+
+/* ==========================================
+   11. iPhone first view height (keep after 10)
+========================================== */
+
+@media (min-width: 375px) and (max-width: 430px) and (orientation: portrait) {
+    .first-view {
+        height: auto;
+        min-height: 0;
+    }
+
+    .hero {
+        flex: none;
+        justify-content: flex-start;
+        /* screen height - header - space for the next title */
+        min-height: calc(100svh - 96px);
+    }
+
+    /* push the scroll text to the bottom of the hero */
+    .scroll-cue {
+        margin-top: auto;
+        padding-top: 16px;
+    }
+}
+
+/* ==========================================
+   12. Show 開発実績 title on first view (iPhone)
+========================================== */
+
+@media (min-width: 375px) and (max-width: 430px) and (orientation: portrait) {
+    section#work {
+        opacity: 1 !important;
+        transform: none !important;
+        visibility: visible !important;
+        padding-top: 16px !important;  /* less blank space above the title */
+    }
+}
+
+/* ==========================================
+   13. Myanmar hero on iPhone (keep last)
+========================================== */
+
+@media (min-width: 375px) and (max-width: 430px) and (orientation: portrait) {
+    html[lang="my"] .hero {
+        padding: 4px 0 0;
+        justify-content: space-evenly;  /* share the empty space */
+    }
+
+    html[lang="my"] .hero-title {
+        font-size: 30px !important;
+        line-height: 1.5;
+        margin: 4px 0 10px;
+    }
+
+    html[lang="my"] .hero-lead {
+        font-size: 14px;
+        line-height: 1.9;
+        margin-bottom: 12px;
+    }
+
+    html[lang="my"] .hero-actions {
+        flex-wrap: nowrap;
+        gap: 14px;
+    }
+
+    html[lang="my"] .hero-actions a {
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    html[lang="my"] .btn-primary {
+        padding: 8px 14px;
+    }
+
+    html[lang="my"] .hero-stats {
+        margin-top: 0;
+        gap: 8px;
+    }
+
+    html[lang="my"] .stat {
+        padding: 8px 10px;
+        line-height: 1.6;
+    }
+
+    html[lang="my"] .scroll-cue {
+        margin-top: 0;  /* stop pushing it to the bottom */
+        padding: 0 0 6px;
+        letter-spacing: 0;
+    }
+
+    html[lang="my"] .scroll-line {
+        height: 20px;
+    }
+}
+
+
 
